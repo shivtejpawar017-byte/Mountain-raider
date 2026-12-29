@@ -1,0 +1,32 @@
+<html>
+<head>
+    <title>Mountain Rider</title>
+    <style>
+        body {
+            background: skyblue;
+            text-align: center;
+            font-family: Arial;
+        }
+        h1 {
+            color: darkblue;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            background: green;
+            color: white;
+            border: none;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🏔️ MOUNTAIN RIDER 🏍️</h1>
+<p>Welcome to our mountain adventure!</p>
+<button onclick="alert('Game Started!')">
+START GAME
+</button>
+
+</body>
+</html>
